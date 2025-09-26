@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meme Generator</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka+One&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1>Meme Generator </h1>
+    <div class="meme-generator">
+      <label for="imageFileInput">Select an Image</label>
+      <input type="file" id="imageFileInput">
+
+      <label for="topTextInput">Top Text</label>
+      <input type="text" id="topTextInput" placeholder="Enter top text">
+
+      <label for="bottomTextInput">Bottom Text</label>
+      <input type="text" id="bottomTextInput" placeholder="Enter bottom text">
+
+      <button id="generateBtn">Generate Meme</button>
+      <canvas id="meme"></canvas>
+
+      <button id="downloadBtn">Download Meme</button>
+    </div>
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
